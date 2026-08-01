@@ -1,17 +1,13 @@
-import React from 'react'
-import'./App.css'
-import Mainpage from './shoppingfolder/pages/Mainpage'
+import React from 'react';
+import './App.css';
+import Mainpage from './shoppingfolder/pages/Mainpage';
 
 const App = () => {
   return (
     <div>
-
-      <Mainpage/>
-
+      <Mainpage />
     </div>
-    
+  );
+};
 
-  )
-}
-
-export default App
+export default App;
